@@ -1,0 +1,96 @@
+export const profile = {
+  name: "Meera Jasmine",
+  role: "Full Stack Web Developer",
+  location: "Madurai, India",
+  email: "jasminemydeen123@gmail.com",
+  phone: "+91 93635 87770",
+  linkedin: "https://www.linkedin.com/in/meera-jasmine-7b4405326",
+  experience: "3+",
+  summary:
+    "I build thoughtful, responsive web experiences — from learning platforms and e-commerce stores to custom websites. I enjoy turning business requirements into clean, reliable digital products.",
+};
+
+export const skills = [
+  { name: "PHP", group: "Backend" },
+  { name: "Laravel", group: "Backend" },
+  { name: "ReactJS", group: "Frontend" },
+  { name: "JavaScript", group: "Frontend" },
+  { name: "HTML & CSS", group: "Frontend" },
+  { name: "Bootstrap", group: "Frontend" },
+  { name: "jQuery", group: "Frontend" },
+  { name: "WordPress", group: "CMS" },
+  { name: "Magento", group: "E-commerce" },
+  { name: "MySQL", group: "Database" },
+  { name: "REST APIs", group: "Integration" },
+  { name: "Git & GitHub", group: "Tools" },
+];
+
+export const projects = [
+  {
+    number: "01",
+    title: "Learning Management System",
+    category: "LARAVEL · LMS",
+    description:
+      "Worked on a Laravel-based learning platform, contributing to student, instructor and admin workflows, course management and learning progress features.",
+    tags: ["PHP", "Laravel", "MySQL", "JavaScript"],
+    type: "Professional project",
+    accent: "violet",
+  },
+  {
+    number: "02",
+    title: "Learning Management Website",
+    category: "WORDPRESS · LMS",
+    description:
+      "Contributed to a WordPress LMS website, working on website setup, customisation and implementing requested website updates.",
+    tags: ["WordPress", "PHP", "CSS"],
+    type: "Professional project",
+    accent: "blue",
+  },
+  {
+    number: "03",
+    title: "E-commerce Shopping Website",
+    category: "MAGENTO · E-COMMERCE",
+    description:
+      "Worked on a Magento shopping website, including theme and module customisation, product and order workflows, and responsive interface updates.",
+    tags: ["Magento", "PHP", "MySQL", "JavaScript"],
+    type: "Professional project",
+    accent: "orange",
+  },
+  {
+    number: "04",
+    title: "Ayurvedic Product Website",
+    category: "WORDPRESS · PRODUCT SALES",
+    description:
+      "Contributed to a WordPress website for Ayurvedic product sales, focusing on basic website updates, content and customisation tasks.",
+    tags: ["WordPress", "HTML", "CSS"],
+    type: "Professional project",
+    accent: "green",
+  },
+  {
+    number: "05",
+    title: "Dog Onboarding Website",
+    category: "REACTJS · FREELANCE",
+    description:
+      "Independently developed a responsive dog onboarding website with reusable React components, Google Maps integration and a contact form with email functionality.",
+    tags: ["ReactJS", "JavaScript", "Google Maps", "CSS"],
+    type: "Freelance project",
+    accent: "pink",
+  },
+];
+
+export const experience = [
+  {
+    period: "June 2023 — Present",
+    role: "Full Stack Developer",
+    company: "Brick Steel Enterprises",
+    detail:
+      "Developing and maintaining web applications across LMS and e-commerce projects. Working with PHP, Laravel, Magento, WordPress, JavaScript and MySQL.",
+  },
+  {
+    period: "Freelance",
+    role: "Freelance Web Developer",
+    company: "Independent project",
+    detail:
+      "Completed a dog onboarding website independently using ReactJS, including responsive UI, Google Maps and email-enabled contact form functionality.",
+  },
+];
