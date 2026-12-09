@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, type Variants } from "framer-motion";
 import {
   ArrowDownRight, ArrowRight, ArrowUpRight, AtSign, BriefcaseBusiness,
   Check, Code2, Download, Github, Globe2, Layers3, Linkedin, Mail,
@@ -7,9 +7,19 @@ import {
 } from "lucide-react";
 import { experience, profile, projects, skills } from "./data";
 
-const reveal = {
-  hidden: { opacity: 0, y: 24 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } },
+const reveal: Variants = {
+  hidden: {
+    opacity: 0,
+    y: 24,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.65,
+      ease: [0.22, 1, 0.36, 1] as [number, number, number, number],
+    },
+  },
 };
 
 function SectionTitle({ eyebrow, title, note }: { eyebrow: string; title: string; note?: string }) {
