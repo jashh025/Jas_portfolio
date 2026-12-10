@@ -18,11 +18,11 @@ export const skills = [
   { name: "NodeJs", group: "Backend" },
   { name: "JavaScript", group: "Frontend" },
   { name: "HTML & CSS", group: "Frontend" },
+  { name: "MySQL", group: "Database" },
   { name: "Bootstrap", group: "Frontend" },
   { name: "jQuery", group: "Frontend" },
   { name: "WordPress", group: "CMS" },
   { name: "Magento", group: "E-commerce" },
-  { name: "MySQL", group: "Database" },
   { name: "REST APIs", group: "Integration" },
   { name: "Git & GitHub", group: "Tools" },
 ];
