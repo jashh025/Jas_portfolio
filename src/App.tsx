@@ -353,7 +353,7 @@ export default function App() {
           </div>
 
           <div>
-            <strong>01</strong>
+            <strong>02</strong>
             <small>Independent freelance build</small>
           </div>
         </section>
