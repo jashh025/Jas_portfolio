@@ -662,7 +662,7 @@ export default function App() {
                 <ArrowUpRight size={15} />
               </a>
 
-             /* <div className="social-links">
+              {/* <div className="social-links">
                <a
                   href={profile.linkedin}
                   target="_blank"
@@ -687,10 +687,10 @@ export default function App() {
                 >
                   <AtSign size={17} />
                 </a>
-              </div> */
+              </div> */}
             </div>
 
-            /* <form
+            {/* <form
               className="contact-form"
               onSubmit={sendMessage}
             >
@@ -736,7 +736,7 @@ export default function App() {
                   ? "Your email app should open with your message ready."
                   : "This form opens your email app — no details are stored on this site."}
               </span>
-            </form> */
+            </form> */}
           </div>
         </section>
       </main>
