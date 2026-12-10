@@ -1,6 +1,6 @@
 export const profile = {
   name: "Meera Jasmine",
-  role: "Full Stack Web Developer",
+  role: "Full Stack Developer",
   location: "Madurai, India",
   email: "jashh025@gmail.com",
   phone: "",
@@ -40,16 +40,6 @@ export const projects = [
   },
   {
     number: "02",
-    title: "Learning Management Website",
-    category: "WORDPRESS · LMS",
-    description:
-      "Contributed to a WordPress LMS website, working on website setup, customisation and implementing requested website updates.",
-    tags: ["WordPress", "PHP", "CSS"],
-    type: "Professional project",
-    accent: "blue",
-  },
-  {
-    number: "03",
     title: "E-commerce Shopping Website",
     category: "MAGENTO · E-COMMERCE",
     description:
@@ -59,7 +49,7 @@ export const projects = [
     accent: "orange",
   },
   {
-    number: "04",
+    number: "03",
     title: "Ayurvedic Product Website",
     category: "WORDPRESS · PRODUCT SALES",
     description:
@@ -69,7 +59,7 @@ export const projects = [
     accent: "green",
   },
   {
-    number: "05",
+    number: "04",
     title: "Dog Onboarding Website",
     category: "REACTJS · FREELANCE",
     description:
@@ -78,13 +68,23 @@ export const projects = [
     type: "Freelance project",
     accent: "pink",
   },
+  {
+  number: "05",
+  title: "Startup Business Website",
+  category: "REACTJS · FREELANCE",
+  description:
+    "Independently developing a responsive website for a startup company using React.js, focusing on modern UI design, reusable components and user-friendly functionality.",
+  tags: ["ReactJS", "JavaScript", "CSS", "Responsive Design"],
+  type: "Freelance project",
+  accent: "blue",
+},
 ];
 
 export const experience = [
   {
     period: "June 2023 — Present",
     role: "Full Stack Developer",
-    company: "Brick Steel Enterprises",
+    company: "",
     detail:
       "Developing and maintaining web applications across LMS and e-commerce projects. Working with PHP, Laravel, Magento, WordPress, JavaScript and MySQL.",
   },
