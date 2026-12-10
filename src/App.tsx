@@ -185,14 +185,6 @@ export default function App() {
               <a className="button button-quiet" href="#contact">
                 Get in touch <ArrowDownRight size={17} />
               </a>
-
-              <a
-                className="resume-link"
-                href="/resume.pdf"
-                download
-              >
-                <Download size={15} /> Resume
-              </a>
             </div>
 
             <div className="hero-meta">
