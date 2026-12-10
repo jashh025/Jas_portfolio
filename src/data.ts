@@ -74,7 +74,7 @@ export const projects = [
   category: "REACTJS · FREELANCE",
   description:
     "Independently developing a responsive website for a startup company using React.js, focusing on modern UI design, reusable components and user-friendly functionality.",
-  tags: ["ReactJS", "JavaScript", "CSS", "Responsive Design"],
+  tags: ["ReactJS", " NextJs", "JavaScript", "CSS", "Responsive Design"],
   type: "Freelance project",
   accent: "blue",
 },
@@ -91,8 +91,8 @@ export const experience = [
   {
     period: "Freelance",
     role: "Freelance Web Developer",
-    company: "Independent project",
+    company:"",
     detail:
-      "Completed a dog onboarding website independently using ReactJS, including responsive UI, Google Maps and email-enabled contact form functionality.",
+      "Working independently on freelance projects, developing responsive and user-friendly web solutions using modern technologies. Experienced in handling project requirements, UI development, integrations and ongoing client projects."
   },
 ];
